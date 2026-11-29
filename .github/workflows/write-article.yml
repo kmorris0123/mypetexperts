@@ -7,8 +7,7 @@ name: Write an article
 
 on:
   schedule:
-    - cron: '17 13,23 * * *'
-    - cron: '17 18 * * *'
+    - cron: '17 7,10,13 * * *' # night shift: 11:17pm, 2:17am, 5:17am Pacific (Claude plan is free for Kyle by day)
   workflow_dispatch:
     inputs:
       kind:
