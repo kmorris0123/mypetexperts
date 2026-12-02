@@ -313,8 +313,8 @@ can-dogs-eat-lemon-grass,dogs,Can dogs eat lemon grass?,high,merged:can-dogs-eat
 can-dogs-eat-lemongrass,dogs,Can dogs eat lemongrass?,high,done
 can-dogs-eat-lettuce-and-tomatoes,dogs,Can dogs eat lettuce and tomatoes?,high,todo
 can-dogs-eat-licorice,dogs,Can dogs eat licorice?,high,skipped-no-sources
-can-dogs-eat-macaroni-and-cheese,dogs,Can dogs eat macaroni and cheese?,high,todo
-can-dogs-eat-macaroni-cheese,dogs,Can dogs eat macaroni cheese?,high,todo
+can-dogs-eat-macaroni-and-cheese,dogs,Can dogs eat macaroni and cheese?,high,done
+can-dogs-eat-macaroni-cheese,dogs,Can dogs eat macaroni cheese?,high,merged:can-dogs-eat-macaroni-and-cheese
 can-dogs-eat-marrowfat-peas,dogs,Can dogs eat marrowfat peas?,high,todo
 can-dogs-eat-mozzarella-cheese,dogs,Can dogs eat mozzarella cheese?,high,merged:what-cheese-can-dogs-eat
 can-dogs-eat-multigrain-bread,dogs,Can dogs eat multigrain bread?,high,todo
