@@ -319,7 +319,7 @@ can-dogs-eat-marrowfat-peas,dogs,Can dogs eat marrowfat peas?,high,todo
 can-dogs-eat-mozzarella-cheese,dogs,Can dogs eat mozzarella cheese?,high,merged:what-cheese-can-dogs-eat
 can-dogs-eat-multigrain-bread,dogs,Can dogs eat multigrain bread?,high,todo
 can-dogs-eat-naan-bread,dogs,Can dogs eat naan bread?,high,todo
-can-dogs-eat-natural-peanut-butter,dogs,Can dogs eat natural peanut butter?,high,todo
+can-dogs-eat-natural-peanut-butter,dogs,Can dogs eat natural peanut butter?,high,merged:what-peanut-butter-can-dogs-eat
 can-dogs-eat-onions,dogs,Can dogs eat onions?,high,todo
 can-dogs-eat-onions-and-tomatoes,dogs,Can dogs eat onions and tomatoes?,high,todo
 can-dogs-eat-onions-safely,dogs,Can dogs eat onions safely?,high,todo
@@ -413,7 +413,7 @@ can-my-dog-eat-potato-salad,dogs,Can my dog eat potato salad?,high,merged:can-do
 can-puppies-eat-cat-food,dogs,Can puppies eat cat food?,high,todo
 what-cheese-can-dogs-eat,dogs,What cheese can dogs eat?,high,done
 what-kind-of-rice-can-dogs-eat,dogs,What kind of rice can dogs eat?,high,todo
-what-peanut-butter-can-dogs-eat,dogs,What peanut butter can dogs eat?,high,todo
+what-peanut-butter-can-dogs-eat,dogs,What peanut butter can dogs eat?,high,done
 what-rice-can-dogs-eat,dogs,What rice can dogs eat?,high,todo
 can-cats-die-from-eating-a-poisoned-rat,cats,Can cats die from eating a poisoned rat?,normal,todo
 can-cats-eat-aloe,cats,Can cats eat aloe?,normal,done
