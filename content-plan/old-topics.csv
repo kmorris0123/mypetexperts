@@ -426,7 +426,7 @@ can-cats-eat-bamboo,cats,Can cats eat bamboo?,normal,todo
 can-cats-eat-basil,cats,Can cats eat basil?,normal,done
 can-cats-eat-beans,cats,Can cats eat beans?,normal,skipped-no-sources
 can-cats-eat-beets,cats,Can cats eat beets?,normal,todo
-can-cats-eat-bell-peppers,cats,Can cats eat bell peppers?,normal,todo
+can-cats-eat-bell-peppers,cats,Can cats eat bell peppers?,normal,skipped-no-sources
 can-cats-eat-berries,cats,Can cats eat berries?,normal,todo
 can-cats-eat-biscuits,cats,Can cats eat biscuits?,normal,todo
 can-cats-eat-black-beans,cats,Can cats eat black beans?,normal,todo
@@ -511,7 +511,7 @@ can-cats-eat-ladybugs,cats,Can cats eat ladybugs?,normal,todo
 can-cats-eat-lamb,cats,Can cats eat lamb?,normal,todo
 can-cats-eat-lasagna,cats,Can cats eat lasagna?,normal,todo
 can-cats-eat-lavender,cats,Can cats eat lavender?,normal,todo
-can-cats-eat-leeks,cats,Can cats eat leeks?,normal,todo
+can-cats-eat-leeks,cats,Can cats eat leeks?,normal,done
 can-cats-eat-lemon,cats,Can cats eat lemon?,normal,done
 can-cats-eat-lentils,cats,Can cats eat lentils?,normal,todo
 can-cats-eat-lime,cats,Can cats eat lime?,normal,merged:can-cats-eat-lemon
