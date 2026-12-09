@@ -292,7 +292,7 @@ can-dogs-eat-grain-bread,dogs,Can dogs eat grain bread?,high,todo
 can-dogs-eat-granny-smith-apples,dogs,Can dogs eat granny smith apples?,high,todo
 can-dogs-eat-grape-seed-oil,dogs,Can dogs eat grape seed oil?,high,skipped-no-sources
 can-dogs-eat-green-beans,dogs,Can dogs eat green beans?,high,todo
-can-dogs-eat-green-tea-ice-cream,dogs,Can dogs eat green tea ice cream?,high,todo
+can-dogs-eat-green-tea-ice-cream,dogs,Can dogs eat green tea ice cream?,high,done
 can-dogs-eat-ham,dogs,Can dogs eat ham?,high,todo
 can-dogs-eat-ham-bone,dogs,Can dogs eat ham bone?,high,done
 can-dogs-eat-ham-fat,dogs,Can dogs eat ham fat?,high,merged:can-dogs-eat-bacon-fat
