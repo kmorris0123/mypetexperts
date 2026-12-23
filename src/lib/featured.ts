@@ -155,5 +155,5 @@ export function featuredSvg(spec: FeaturedSpec, opts: { title?: string } = {}): 
     </g>`;
 
   const label = opts.title ? `<title>${esc(opts.title)}</title>` : '';
-  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${FEATURED_WIDTH} ${FEATURED_HEIGHT}" width="${FEATURED_WIDTH}" height="${FEATURED_HEIGHT}" role="img">${label}<rect width="${FEATURED_WIDTH}" height="${FEATURED_HEIGHT}" fill="${c.bg}" />${parts.join('')}${polaroid}</svg>`;
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${FEATURED_WIDTH} ${FEATURED_HEIGHT}" width="${FEATURED_WIDTH}" height="${FEATURED_HEIGHT}" ${label ? 'role="img"' : 'aria-hidden="true"'}>${label}<rect width="${FEATURED_WIDTH}" height="${FEATURED_HEIGHT}" fill="${c.bg}" />${parts.join('')}${polaroid}</svg>`;
 }

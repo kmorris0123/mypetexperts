@@ -1,0 +1,17 @@
+---
+import Page from '../layouts/Page.astro';
+import { SITE_NAME, CONTACT_EMAIL } from '../consts';
+---
+
+<Page title="Accessibility" description={`How ${SITE_NAME} approaches accessibility, and how to get help using the site.`}>
+  <p class="muted">Last updated December 23, 2026</p>
+  <h2>What we aim for</h2>
+  <p>We want everyone to be able to use {SITE_NAME}, including people who use a screen reader, a keyboard instead of a mouse, larger text or high contrast. We use the Web Content Accessibility Guidelines (WCAG) 2.2, Level AA, as our guide.</p>
+  <h2>What we do</h2>
+  <p>We check pages with an automated accessibility checker and fix the problems it finds. That covers things like text contrast, labels on buttons and links, descriptions on images and page structure. We last did this on December 23, 2026.</p>
+  <h2>What may not work perfectly</h2>
+  <p>Automated checks can't find everything, and we haven't had an independent audit, so some parts of the site may still be hard to use.</p>
+  <p>Product links go to stores we don't run, such as Amazon, and we can't control how accessible their pages are.</p>
+  <h2>Get help or report a problem</h2>
+  <p>If something on this site doesn't work for you, tell us and we'll help you get what you came for and work on a fix. It helps to include the page address, what you were trying to do, and the browser or assistive technology you use. Email <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>.</p>
+</Page>
