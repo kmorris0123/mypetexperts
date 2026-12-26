@@ -509,7 +509,7 @@ can-cats-eat-kiwi,cats,Can cats eat kiwi?,normal,todo
 can-cats-eat-korean-pears,cats,Can cats eat korean pears?,normal,todo
 can-cats-eat-ladybugs,cats,Can cats eat ladybugs?,normal,todo
 can-cats-eat-lamb,cats,Can cats eat lamb?,normal,todo
-can-cats-eat-lasagna,cats,Can cats eat lasagna?,normal,todo
+can-cats-eat-lasagna,cats,Can cats eat lasagna?,normal,merged:can-cats-eat-pasta
 can-cats-eat-lavender,cats,Can cats eat lavender?,normal,todo
 can-cats-eat-leeks,cats,Can cats eat leeks?,normal,done
 can-cats-eat-lemon,cats,Can cats eat lemon?,normal,done
@@ -528,7 +528,7 @@ can-cats-eat-moths,cats,Can cats eat moths?,normal,todo
 can-cats-eat-mushrooms,cats,Can cats eat mushrooms?,normal,todo
 can-cats-eat-mustard,cats,Can cats eat mustard?,normal,todo
 can-cats-eat-nectarines,cats,Can cats eat nectarines?,normal,todo
-can-cats-eat-noodles,cats,Can cats eat noodles?,normal,todo
+can-cats-eat-noodles,cats,Can cats eat noodles?,normal,merged:can-cats-eat-pasta
 can-cats-eat-nuts,cats,Can cats eat nuts?,normal,todo
 can-cats-eat-oats,cats,Can cats eat oats?,normal,todo
 can-cats-eat-olive-oil,cats,Can cats eat olive oil?,normal,todo
@@ -540,7 +540,7 @@ can-cats-eat-oysters,cats,Can cats eat oysters?,normal,todo
 can-cats-eat-pancakes,cats,Can cats eat pancakes?,normal,todo
 can-cats-eat-papaya,cats,Can cats eat papaya?,normal,todo
 can-cats-eat-parsley,cats,Can cats eat parsley?,normal,todo
-can-cats-eat-pasta,cats,Can cats eat pasta?,normal,todo
+can-cats-eat-pasta,cats,Can cats eat pasta?,normal,done
 can-cats-eat-peach,cats,Can cats eat peach?,normal,todo
 can-cats-eat-peaches,cats,Can cats eat peaches?,normal,todo
 can-cats-eat-peanuts,cats,Can cats eat peanuts?,normal,todo
@@ -579,7 +579,7 @@ can-cats-eat-sausage,cats,Can cats eat sausage?,normal,todo
 can-cats-eat-seaweed,cats,Can cats eat seaweed?,normal,todo
 can-cats-eat-slim-jims,cats,Can cats eat slim jims?,normal,todo
 can-cats-eat-sour-cream,cats,Can cats eat sour cream?,normal,todo
-can-cats-eat-spaghetti,cats,Can cats eat spaghetti?,normal,todo
+can-cats-eat-spaghetti,cats,Can cats eat spaghetti?,normal,merged:can-cats-eat-pasta
 can-cats-eat-spam,cats,Can cats eat spam?,normal,todo
 can-cats-eat-spicy-food,cats,Can cats eat spicy food?,normal,todo
 can-cats-eat-spider-plants,cats,Can cats eat spider plants?,normal,todo
