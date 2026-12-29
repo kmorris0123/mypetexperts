@@ -461,8 +461,8 @@ can-cats-eat-cilantro,cats,Can cats eat cilantro?,normal,done
 can-cats-eat-cinnamon,cats,Can cats eat cinnamon?,normal,done
 can-cats-eat-clams,cats,Can cats eat clams?,normal,todo
 can-cats-eat-cockroaches,cats,Can cats eat cockroaches?,normal,todo
-can-cats-eat-coconut,cats,Can cats eat coconut?,normal,todo
-can-cats-eat-coconut-oil,cats,Can cats eat coconut oil?,normal,todo
+can-cats-eat-coconut,cats,Can cats eat coconut?,normal,done
+can-cats-eat-coconut-oil,cats,Can cats eat coconut oil?,normal,merged:can-cats-eat-coconut
 can-cats-eat-cooked-fish,cats,Can cats eat cooked fish?,normal,merged:can-cats-eat-fish
 can-cats-eat-cookies,cats,Can cats eat cookies?,normal,todo
 can-cats-eat-cotton-candy,cats,Can cats eat cotton candy?,normal,todo
